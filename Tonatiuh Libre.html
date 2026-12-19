@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tonatiuh Libre</title>
+<meta name="claude:search" content="Página de enlaces centrada al estilo link-in-bio para Tonatiuh Libre. Reúne botones a Google Maps, Instagram, Facebook y TikTok, cada uno con los colores de su red. Fondo verde suave de aspecto natural, con modo claro y oscuro. También conocida como tarjeta de enlaces o Linktree.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#e6ece1; --ink:#1f2b1c; --muted:#5d6b58; --moss:#4f6b42; --card:#f8faf5; --line:#cfd8c8;
+    box-sizing:border-box;
+    padding-top:env(safe-area-inset-top,0px);
+    padding-bottom:env(safe-area-inset-bottom,0px);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#141b12; --ink:#eaf0e5; --muted:#9fae99; --moss:#9dbb8a; --card:#1d2719; --line:#2f3c2b;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#141b12; --ink:#eaf0e5; --muted:#9fae99; --moss:#9dbb8a; --card:#1d2719; --line:#2f3c2b;
+  }
+  html{scroll-padding-top:env(safe-area-inset-top,0px)}
+  *{box-sizing:border-box;margin:0}
+  body{
+    min-height:100vh;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+    display:flex;justify-content:center;
+    padding:44px 20px 40px;
+  }
+  main{width:100%;max-width:420px;text-align:center}
+  .avatar{
+    width:104px;height:104px;border-radius:50%;
+    background:var(--moss);color:var(--card);
+    display:grid;place-items:center;
+    font-family:"Young Serif",Georgia,serif;font-size:2.6rem;
+    margin:0 auto 18px;border:4px solid var(--card);
+  }
+  h1{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:2rem;line-height:1.15}
+  .handle{color:var(--moss);font-weight:600;margin-top:4px}
+  .bio{color:var(--muted);margin:12px auto 30px;max-width:30ch;line-height:1.5}
+  ul{list-style:none;padding:0;display:grid;gap:12px}
+  a.btn{
+    display:flex;align-items:center;gap:14px;
+    padding:14px 18px;border-radius:16px;
+    text-decoration:none;font-weight:600;font-size:1.02rem;text-align:left;
+    transition:transform .2s, box-shadow .2s;
+  }
+  a.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.18)}
+  a.btn:focus-visible{outline:3px solid var(--moss);outline-offset:3px}
+  a.btn svg{width:28px;height:28px;flex:none}
+  .t{flex:1}
+  .t small{display:block;font-weight:500;font-size:.82rem;opacity:.85}
+  .google{background:#fff;color:#202124;border:1px solid var(--line)}
+  .instagram{color:#fff;background:linear-gradient(45deg,#f9a03c 0%,#f0453a 30%,#d62976 55%,#962fbf 78%,#4f5bd5 100%)}
+  .facebook{color:#fff;background:#1877f2}
+  .tiktok{color:#fff;background:#000}
+  .tiktok svg{filter:drop-shadow(-1.5px -1px 0 #25f4ee) drop-shadow(1.5px 1px 0 #fe2c55)}
+  @media (prefers-reduced-motion: reduce){a.btn{transition:none}a.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="avatar" aria-hidden="true">T</div>
+  <h1>Tonatiuh Libre</h1>
+  <p class="handle">@tonatiuh_libre</p>
+  <p class="bio">Encuéntrame en mis redes y en Google.</p>
+
+  <ul>
+    <li><a class="btn google" href="https://maps.app.goo.gl/7K5e9cYiKXK6uJ6bA" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4335" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.8" fill="#fff"/></svg>
+      <span class="t">Google Maps<small>Cómo llegar</small></span></a></li>
+
+    <li><a class="btn instagram" href="https://www.instagram.com/tonatiuh_libre?cnvx=MWhwYmZoaWthYnV2Nw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="#fff" stroke="none"/></svg>
+      <span class="t">Instagram<small>@tonatiuh_libre</small></span></a></li>
+
+    <li><a class="btn facebook" href="https://www.facebook.com/share/1AV3ZpFAHc/?mibextid=wwXIfr" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg>
+      <span class="t">Facebook</span></a></li>
+
+    <li><a class="btn tiktok" href="https://www.tiktok.com/@tonatiuh_libre?_r=1&amp;_t=ZS-9CMxlSfrM49" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.6 3c.3 2.3 1.7 3.8 3.9 3.9v3c-1.4.1-2.7-.3-3.9-1.1v5.6c0 3.5-2.8 5.6-5.6 5.6-3 0-5.4-2.4-5.4-5.4 0-3.4 3-5.8 6.3-5.3v3.1c-1.6-.5-3.3.6-3.3 2.2 0 1.3 1 2.3 2.3 2.3 1.4 0 2.4-1 2.4-2.6V3h3.3z"/></svg>
+      <span class="t">TikTok<small>@tonatiuh_libre</small></span></a></li>
+  </ul>
+</main>
+</body>
+</html>
